@@ -26,6 +26,7 @@ services:
       POSTGRES_DB: ${DB_NAME}
     ports:
       - "5432:5432"
+    restart: no
     volumes:
       - helium-db:/var/lib/postgresql/data
     healthcheck:
@@ -44,6 +45,7 @@ services:
     env_file:
       - .env
     command: npx prisma migrate dev
+    restart: no
     volumes:
       - .:/app
       - /app/node_modules
