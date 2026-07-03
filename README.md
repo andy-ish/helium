@@ -36,6 +36,9 @@ Certain pages have hardcoded constants associated with them; for example, header
 
 | Name                     | Description                                                                                                     |
 |--------------------------|-----------------------------------------------------------------------------------------------------------------|
+| `DB_USER`                | The username of the database.                                                                                   |
+| `DB_PASSWORD`            | The password of the database.                                                                                   |
+| `DB_NAME`                | The name of the database.                                                                                       |
 | `DATABASE_URI`           | The database URI to use. PostgreSQL is required.                                                                |
 | `JWT_SECRET`             | The JWT secret key to use. You can generate one with `openssl rand -hex 32`.                                    |
 | `HOST`                   | The location where this service is hosted. No trailing slashes.                                                 |
